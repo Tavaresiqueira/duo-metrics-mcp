@@ -209,6 +209,18 @@ tempCodeRunnerFile.py
 # PyPI configuration file
 .pypirc
 
+# Node
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local Duolingo auth/session material
+.duolingo-session.json
+.duolingo-session.*.json
+
 # Marimo
 marimo/_static/
 marimo/_lsp/
